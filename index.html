@@ -366,6 +366,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
     <a href="#experience">Experience</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
+    <a href="#opensource">Open Source</a>
     <a href="#contact">Contact</a>
   </div>
   <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -599,7 +600,23 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
   <h2 class="section-title reveal">Selected <span class="gradient">work</span></h2>
   <div class="projects-grid stagger-children">
 
-    <div class="project-card reveal" style="--i:0">
+    <a href="https://github.com/Maanik23/agentic-content-pipeline" target="_blank" rel="noopener noreferrer" class="project-card reveal" style="--i:0;text-decoration:none;color:inherit">
+      <div class="glow"></div>
+      <div class="project-label" style="display:flex;align-items:center;gap:.5rem">Open Source <span style="font-size:.6rem;padding:.15rem .5rem;background:rgba(0,229,160,.1);border:1px solid rgba(0,229,160,.2);border-radius:100px;color:var(--accent3);letter-spacing:.05em">GitHub</span></div>
+      <div class="project-title">Agentic Content Pipeline</div>
+      <div class="project-desc">Multi-agent content system where three AI agents (Strategist, Writer, Reviewer) collaborate through a LangGraph stateful graph. Includes Redis semantic caching, automatic revision loops, human-in-the-loop approval, and SSE streaming.</div>
+      <div class="project-tech"><span>LangGraph</span><span>FastAPI</span><span>Redis</span><span>Pydantic v2</span><span>Docker</span></div>
+    </a>
+
+    <a href="https://github.com/Maanik23/rag-hybrid-search-engine" target="_blank" rel="noopener noreferrer" class="project-card reveal" style="--i:1;text-decoration:none;color:inherit">
+      <div class="glow"></div>
+      <div class="project-label" style="display:flex;align-items:center;gap:.5rem">Open Source <span style="font-size:.6rem;padding:.15rem .5rem;background:rgba(0,229,160,.1);border:1px solid rgba(0,229,160,.2);border-radius:100px;color:var(--accent3);letter-spacing:.05em">GitHub</span></div>
+      <div class="project-title">RAG Hybrid Search Engine</div>
+      <div class="project-desc">Hybrid retrieval engine combining PGVector dense vectors with BM25 sparse search, fused via Reciprocal Rank Fusion. Features a dynamic query router that automatically picks the optimal retrieval strategy per query.</div>
+      <div class="project-tech"><span>PGVector</span><span>BM25</span><span>RRF</span><span>FastAPI</span><span>LangChain</span></div>
+    </a>
+
+    <div class="project-card reveal" style="--i:2">
       <div class="glow"></div>
       <div class="project-label">Platform</div>
       <div class="project-title">FIAE Learning Platform</div>
@@ -607,7 +624,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       <div class="project-tech"><span>Next.js</span><span>Supabase</span><span>Drizzle ORM</span><span>Docker</span><span>TypeScript</span></div>
     </div>
 
-    <div class="project-card reveal" style="--i:1">
+    <div class="project-card reveal" style="--i:3">
       <div class="glow"></div>
       <div class="project-label">AI Assistant</div>
       <div class="project-title">HAI — Vocational AI Assistant</div>
@@ -615,7 +632,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       <div class="project-tech"><span>PGVector</span><span>RAG</span><span>Hybrid Search</span><span>FastAPI</span><span>LLM</span></div>
     </div>
 
-    <div class="project-card reveal" style="--i:2">
+    <div class="project-card reveal" style="--i:4">
       <div class="glow"></div>
       <div class="project-label">Automation</div>
       <div class="project-title">Autonomous Marketing Engine</div>
@@ -623,7 +640,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       <div class="project-tech"><span>LangGraph</span><span>Gemini 2.5 Pro</span><span>Redis</span><span>FastAPI</span></div>
     </div>
 
-    <div class="project-card reveal" style="--i:3">
+    <div class="project-card reveal" style="--i:5">
       <div class="glow"></div>
       <div class="project-label">ML Research</div>
       <div class="project-title">Fake News Detection (NLP)</div>
@@ -631,7 +648,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       <div class="project-tech"><span>NLP</span><span>TF-IDF</span><span>Scikit-learn</span><span>Python</span></div>
     </div>
 
-    <div class="project-card reveal" style="--i:4">
+    <div class="project-card reveal" style="--i:6">
       <div class="glow"></div>
       <div class="project-label">Predictive Analytics</div>
       <div class="project-title">Lead Score Prediction</div>
@@ -639,6 +656,42 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       <div class="project-tech"><span>Logistic Regression</span><span>RFE</span><span>VIF Analysis</span><span>Pandas</span><span>Python</span></div>
     </div>
 
+  </div>
+</section>
+
+<!-- OPEN SOURCE -->
+<section id="opensource" style="max-width:1000px;margin:0 auto">
+  <div class="section-label reveal">Community</div>
+  <h2 class="section-title reveal">Open Source <span class="gradient">Contributions</span></h2>
+  <div class="edu-grid stagger-children">
+    <a href="https://github.com/getzep/graphiti/pull/1376" target="_blank" rel="noopener noreferrer" class="edu-card reveal" style="--i:0;text-decoration:none;color:inherit;cursor:pointer">
+      <div class="edu-year" style="background:rgba(74,124,255,.08);color:var(--accent)">24K+</div>
+      <div class="edu-info">
+        <h3>Graphiti <span style="font-size:.75rem;color:var(--text3);font-weight:400">by Zep</span></h3>
+        <p>Bug fix: CLI --host/--port flags were silently ignored in the MCP server configuration</p>
+      </div>
+    </a>
+    <a href="https://github.com/google/adk-python/pull/5155" target="_blank" rel="noopener noreferrer" class="edu-card reveal" style="--i:1;text-decoration:none;color:inherit;cursor:pointer">
+      <div class="edu-year" style="background:rgba(74,124,255,.08);color:var(--accent)">18K+</div>
+      <div class="edu-info">
+        <h3>Google ADK-Python <span style="font-size:.75rem;color:var(--text3);font-weight:400">by Google</span></h3>
+        <p>Bug fix: text artifacts lost .text attribute after GCS round-trip due to serialization asymmetry</p>
+      </div>
+    </a>
+    <a href="https://github.com/anthropics/courses/pull/149" target="_blank" rel="noopener noreferrer" class="edu-card reveal" style="--i:2;text-decoration:none;color:inherit;cursor:pointer">
+      <div class="edu-year" style="background:rgba(124,92,252,.08);color:var(--accent2)">20K+</div>
+      <div class="edu-info">
+        <h3>Anthropic Courses <span style="font-size:.75rem;color:var(--text3);font-weight:400">by Anthropic</span></h3>
+        <p>Fix: regex syntax error in Lesson 6.1 grading across all three tutorial variants</p>
+      </div>
+    </a>
+    <a href="https://github.com/langchain-ai/langgraph/pull/7405" target="_blank" rel="noopener noreferrer" class="edu-card reveal" style="--i:3;text-decoration:none;color:inherit;cursor:pointer">
+      <div class="edu-year" style="background:rgba(0,229,160,.08);color:var(--accent3)">28K+</div>
+      <div class="edu-info">
+        <h3>LangGraph <span style="font-size:.75rem;color:var(--text3);font-weight:400">by LangChain</span></h3>
+        <p>CI: unified codespell enforcement across 8 libraries in the monorepo</p>
+      </div>
+    </a>
   </div>
 </section>
 
@@ -731,6 +784,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
     <a href="#experience">Experience</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
+    <a href="#opensource">Open Source</a>
     <a href="#contact">Contact</a>
   </div>
   <p style="font-family:var(--font-mono)">Designed &amp; Built by Maanik Garg &middot; 2026</p>
