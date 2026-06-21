@@ -533,6 +533,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
         <li>Led the architecture of the FIAE Learning Platform (Next.js + Supabase + Drizzle ORM), deployed via Docker on Strato. A multi-role system with RBAC serving trainers, trainees, and management across three vocational programs (FIAE, KfB, KI Manager), used daily across Germany.</li>
         <li>Created "HAI," the platform's AI assistant, with a three-tier query architecture: Page Indexing for exact PDF retrieval, PGVector with fine-tuned embeddings and RAG for semantic queries, and SQL for deterministic UI operations. Dynamic routing sends each query to the right retrieval strategy. Result: 90%+ of routine support tickets handled automatically, taking real pressure off trainers.</li>
         <li>Set up the full MLOps lifecycle including drift detection and automated testing, so models stay reliable without constant babysitting.</li>
+        <li>Fine-tuned and served domain-specialised models for regulated fields like tax and legal, running training and inference on local NVIDIA GPUs with CUDA, serving them through NVIDIA Triton, tracking runs and versions in MLflow, and gating each release with an LLM-as-a-Judge evaluation harness.</li>
         <li>Delivered an on-premises AI assistant for a German tax-advisory client, running on a local, OpenAI-compatible inference gateway so confidential client and tax data never leaves the firm's own network. Full data sovereignty and GDPR alignment, with streaming, document-aware chat and a Next.js front end deployed entirely inside the client's infrastructure.</li>
         <li>Built an integrated property-management platform for Ataberk Estate, an international real-estate firm, replacing fragmented manual workflows with a central CRM, an AI chatbot for lead qualification, and a real-time communication layer on a fully open-source stack, engineered to cut administrative workload by around 70%.</li>
       </ul>
@@ -610,8 +611,9 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
         <span class="skill-tag">Docker</span><span class="skill-tag">CI/CD</span>
         <span class="skill-tag">GitHub Actions</span><span class="skill-tag">Redis</span>
         <span class="skill-tag">MLOps</span><span class="skill-tag">LLMOps</span>
-        <span class="skill-tag">Qdrant</span><span class="skill-tag">Supabase</span>
-        <span class="skill-tag">Drift Detection</span>
+        <span class="skill-tag">MLflow</span><span class="skill-tag">NVIDIA Triton</span>
+        <span class="skill-tag">CUDA</span><span class="skill-tag">Qdrant</span>
+        <span class="skill-tag">Supabase</span><span class="skill-tag">Drift Detection</span>
       </div>
     </div>
 
@@ -619,6 +621,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       <div class="skill-icon" style="background:rgba(255,180,50,.1)">&#128202;</div>
       <div class="skill-card-title">Data &amp; Analytics</div>
       <div class="skill-tags">
+        <span class="skill-tag">PyTorch</span><span class="skill-tag">TensorFlow</span>
         <span class="skill-tag">Random Forest</span><span class="skill-tag">XGBoost</span>
         <span class="skill-tag">Scikit-learn</span><span class="skill-tag">Pandas</span>
         <span class="skill-tag">NumPy</span><span class="skill-tag">Tableau</span>
