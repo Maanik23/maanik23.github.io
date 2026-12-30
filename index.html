@@ -533,13 +533,12 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       </div>
       <div class="tl-company">WONGDOODY (an Infosys company), Berlin, Germany</div>
       <ul class="tl-bullets">
-        <li><strong>Core AI agent:</strong> Own the core agent of an enterprise creative platform (FastAPI backend, frontend, model layer) that generates, edits, translates and adapts brand images and videos, including bulk edits that apply one change across many images in a single run.</li>
-        <li><strong>Chat orchestrator:</strong> Building one chat for all agents with Google ADK, deployed on Google Cloud (Cloud Run, Agent Runtime). It interprets user intent, routes each request to the right LangGraph sub-agent for touch-up, resizing, remixing or translation, then tags and stores the finished image.</li>
-        <li><strong>Context and memory:</strong> Unifying agents that were each configured separately behind one backend, with short-term memory for multi-step edits and long-term memory for campaign and user context.</li>
-        <li><strong>Self-hosted LLM inference:</strong> Responsible for the in-house AI server: deploying GLM-5.3 with vLLM and tuning GPU memory use and context length for higher throughput and a shorter time to first token (TTFT).</li>
-        <li><strong>Guardrails and observability:</strong> Implemented layered guardrails (brand compliance, text accuracy, content safety) and tracing that links every generated asset to its prompt, model call and parameters.</li>
+        <li><strong>Core AI agent:</strong> Own the core agent of an enterprise creative platform, from FastAPI backend to frontend and model layer. It generates, edits and translates brand images and videos, and applies one change across many images in a single run.</li>
+        <li><strong>Chat orchestrator:</strong> Build one chat that connects every agent, using Google ADK on Google Cloud (Cloud Run, Agent Runtime). It interprets user intent, routes each request to the right LangGraph sub-agent (touch-up, resize, remix, translate), then tags and stores the finished image.</li>
+        <li><strong>Context and memory:</strong> Bring separately configured agents behind one backend, with short-term memory for multi-step edits and long-term memory for campaign and user context.</li>
+        <li><strong>LLM inference and DevOps:</strong> Run the in-house AI server: deploy GLM-5.3 with vLLM, tune GPU memory use and context length for higher throughput and a shorter time to first token (TTFT), and support server patching.</li>
         <li><strong>Evaluation:</strong> Built an automated pipeline with evaluation sets, custom metrics and a multimodal LLM-as-a-judge that scores text accuracy, brand consistency and visual quality as a release gate in CI/CD.</li>
-        <li><strong>DevOps and backend:</strong> Support AI server patching and maintenance, along with backend work across the platform.</li>
+        <li><strong>Guardrails and observability:</strong> Implemented layered guardrails (brand compliance, text accuracy, content safety) and tracing that links every generated asset to its prompt, model call and parameters.</li>
       </ul>
     </div>
 
@@ -550,12 +549,12 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       </div>
       <div class="tl-company">WAMOCON GmbH, Frankfurt, Germany</div>
       <ul class="tl-bullets">
-        <li>Architected "HAI", a production RAG assistant combining PDF page indexing, PGVector with fine-tuned embeddings, SQL tools and hybrid search with dynamic query routing; it resolves 90%+ of routine tickets automatically.</li>
-        <li>Fine-tuned open-source LLMs with LoRA/QLoRA (PEFT) for domain-specific business use cases and self-hosted them on NVIDIA GPUs, keeping sensitive data on-premise (GDPR) and removing per-token API costs for these workloads.</li>
-        <li>Built a self-hosted evaluation stack: a custom LLM-as-a-judge scoring faithfulness, relevance and correctness, Ragas metrics for retrieval quality, and golden-dataset regression tests run before each release.</li>
-        <li>Set up self-hosted Grafana dashboards for latency, answer quality and usage, plus an MLOps lifecycle with drift detection that monitors and updates models across containerized environments.</li>
-        <li>Replaced manual marketing and content workflows with multi-agent pipelines (LangGraph, Gemini 2.5 Pro, FastAPI, Vertex AI guardrails): strategy planning time fell 70%, content output grew 3x, and Redis semantic caching reduced token spend, with human sign-off before publishing.</li>
-        <li>Consolidated scattered training tools into one multi-role learning platform (Next.js, Supabase, Drizzle ORM, Docker, RBAC) that runs the full apprenticeship lifecycle for the FIAE, KfB and KI Manager programs.</li>
+        <li><strong>RAG assistant:</strong> Architected "HAI", a production assistant that resolves 90%+ of routine tickets. It combines PDF page indexing, PGVector with fine-tuned embeddings, SQL tools and hybrid search with dynamic query routing.</li>
+        <li><strong>Multi-agent pipelines:</strong> Replaced manual marketing and content workflows with agent pipelines (LangGraph, Gemini 2.5 Pro, FastAPI, Vertex AI guardrails). Strategy planning time fell 70%, content output grew 3x, and Redis semantic caching reduced token spend, with human sign-off before publishing.</li>
+        <li><strong>Fine-tuning and self-hosting:</strong> Fine-tuned open-source LLMs with LoRA/QLoRA (PEFT) for domain-specific use cases and self-hosted them on NVIDIA GPUs, keeping sensitive data on-premise (GDPR) and removing per-token API costs.</li>
+        <li><strong>Evaluation:</strong> Built a self-hosted evaluation stack with a custom LLM-as-a-judge (faithfulness, relevance, correctness), Ragas metrics for retrieval quality and golden-dataset regression tests before each release.</li>
+        <li><strong>Observability and MLOps:</strong> Set up self-hosted Grafana dashboards for latency, answer quality and usage, plus an MLOps lifecycle with drift detection that monitors and updates models across containerized environments.</li>
+        <li><strong>Learning platform:</strong> Consolidated scattered training tools into one multi-role platform (Next.js, Supabase, Drizzle ORM, Docker, RBAC) that runs the full apprenticeship lifecycle for the FIAE, KfB and KI Manager programs.</li>
       </ul>
     </div>
 
@@ -566,9 +565,9 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       </div>
       <div class="tl-company">Cognizant, Pune, India</div>
       <ul class="tl-bullets">
-        <li>Deployed Random Forest and XGBoost models for live semiconductor wafer fault detection, handling severe class imbalance with SMOTE and reaching 87% accuracy under k-fold cross-validation.</li>
-        <li>Identified root causes of manufacturing faults with SHAP and permutation importance, giving engineering concrete process targets that raised quality-control benchmarks.</li>
-        <li>Automated the sensor-to-PLM data pipeline and built Java REST services for Windchill PLM, cutting manual data entry by 60%+; introduced CI/CD with GitHub Actions to reduce release errors.</li>
+        <li><strong>Fault detection:</strong> Deployed Random Forest and XGBoost models for live semiconductor wafer fault detection, handling severe class imbalance with SMOTE and reaching 87% accuracy under k-fold cross-validation.</li>
+        <li><strong>Root-cause analysis:</strong> Traced manufacturing faults to their causes with SHAP and permutation importance, giving engineering concrete process targets that raised quality-control benchmarks.</li>
+        <li><strong>Data pipeline and CI/CD:</strong> Automated the sensor-to-PLM data pipeline and built Java REST services for Windchill PLM, cutting manual data entry by 60%+, and introduced CI/CD with GitHub Actions to reduce release errors.</li>
       </ul>
     </div>
 
@@ -579,8 +578,8 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
       </div>
       <div class="tl-company">Leaf Innovations Pvt. Ltd., Delhi, India</div>
       <ul class="tl-bullets">
-        <li>Built a music recommendation engine using collaborative filtering and market basket analysis, achieving 82% accuracy in predicting user preferences across listening sessions.</li>
-        <li>Created Tableau dashboards that visualized user clusters and listening patterns, helping the product team make data-backed decisions about feature priorities.</li>
+        <li><strong>Recommendation engine:</strong> Built a music recommendation engine using collaborative filtering and market basket analysis, achieving 82% accuracy in predicting user preferences across listening sessions.</li>
+        <li><strong>Dashboards:</strong> Created Tableau dashboards that visualized user clusters and listening patterns, helping the product team make data-backed decisions about feature priorities.</li>
       </ul>
     </div>
 
@@ -741,14 +740,14 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;o
     <a href="https://github.com/getzep/graphiti/pull/1376" target="_blank" rel="noopener noreferrer" class="edu-card reveal" style="text-decoration:none;color:inherit;cursor:pointer">
       <div class="edu-year" style="background:rgba(168,124,255,.08);color:var(--accent)">PR #1376</div>
       <div class="edu-info">
-        <h3>Graphiti <span style="font-size:.75rem;color:var(--text3);font-weight:400">by Zep, 32K+ stars</span></h3>
-        <p>Merged: CLI --host/--port flags were silently ignored in the MCP server configuration</p>
+        <h3>Graphiti <span style="font-size:.75rem;color:var(--text3);font-weight:400">by Zep, 34K+ stars</span></h3>
+        <p>Merged: fix for ignored --host and --port settings in the MCP server</p>
       </div>
     </a>
     <a href="https://github.com/getzep/graphiti/pull/1475" target="_blank" rel="noopener noreferrer" class="edu-card reveal" style="text-decoration:none;color:inherit;cursor:pointer">
       <div class="edu-year" style="background:rgba(168,124,255,.08);color:var(--accent)">PR #1475</div>
       <div class="edu-info">
-        <h3>Graphiti <span style="font-size:.75rem;color:var(--text3);font-weight:400">by Zep, 32K+ stars</span></h3>
+        <h3>Graphiti <span style="font-size:.75rem;color:var(--text3);font-weight:400">by Zep, 34K+ stars</span></h3>
         <p>Merged: FalkorDB full-text search fix for backtick tokens and empty queries</p>
       </div>
     </a>
